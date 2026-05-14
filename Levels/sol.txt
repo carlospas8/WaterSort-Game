@@ -1,0 +1,13 @@
+colors:	10
+stacks:	11
+capacity:	5
+
+-1	-1	-1	-1	-1	-1	-1	-1	-1	-1	-1
+6 	2 	5 	5 	8 	6 	6 	4 	3 	1 	-1
+6 	4 	3 	1 	4 	4 	7 	8 	8 	3 	-1
+1 	3 	8 	9 	2 	1 	2 	7 	0 	7 	-1
+9 	0 	9 	5 	5 	9 	2 	0 	0 	7 	-1
+
+-------------
+
+# solution optimale en 31 coups (comparer avec niveau nosol.txt).

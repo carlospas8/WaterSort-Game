@@ -1,0 +1,10 @@
+colors:	2
+stacks:	4
+capacity:	2
+
+0 	1 	-1	-1
+1 	0 	-1	-1
+
+-------------
+
+# solution optimale en 3 coups.
